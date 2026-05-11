@@ -1,0 +1,106 @@
+product_id,pcode,description,type,supplier,price,cost
+1,GD3200,Leaf Blower,Power Tools,Snipper,84.0,36.0
+2,PT1400,Collar,Dog,Luv-Yur-Pet,12.0,5.0
+3,PT2000,Collar,Cat,"Luv-Yur-Pet, Inc.",12.0,5.0
+4,PT2100,Bowl,Cat,Luv-Yur-Pet,7.0,2.0
+5,TY4300,Clown Rattle,Baby Toys,Lil' Folks,12.99,8.49
+6,PT1200,Food,Dog,Gates Supply Company,16.0,4.0
+7,SP2300,Bicycle,Recreational,All-American Bicycles,480.0,200.0
+8,SP2600,Tennis Racket,Recreational,Champion Sporting Goods,83.0,35.0
+9,SP3000,Tent,Camping,RCI,140.0,60.0
+10,TY3500,Gas Station,Child's World,Toyz,33.59,24.8
+11,GD2100,Iris,Bulbs,"Flowers, Etc.",14.0,6.0
+12,GD2400,Hybiscus,Bulbs,"Flowers, Etc.",16.0,7.0
+13,SP2700,Squash Racket,Recreational,Champion Sporting Goods,43.0,18.0
+14,SP3100,Back Pack,Camping,Champion Sporting Goods Inc.,180.0,98.0
+15,TY1650,Skateboard,Sporting Goods,"Champion Sporting Goods, Inc.",18.99,13.51
+16,TY4200,Cloth Rattle,Baby Toys,Lil' Folks,7.98,6.78
+17,GD1001,Shovel,Hand Tools,Lands Alive!,15.0,7.0
+18,PT1300,Toy,Dog,Luv-Yur-Pet,8.0,3.0
+19,SP1400,Basket Ball,Team,Champion Sporting Goods,34.0,16.0
+20,SP2500,Golf Clubs,Recreational,Champion Sporting Goods,600.0,250.0
+21,TY1400,War Fighter,Sporting Goods,"Toyz, Inc.",13.49,9.84
+22,TY4600,Block Bucket,Baby Toys,Lil' Folks,8.96,7.36
+23,TY5100,Wading Pool,Outdoor,Yard Fun,39.99,25.19
+24,GD1500,Hand Spade,Hand Tools,Lands Alive!,10.0,4.0
+25,GD2300,Daffidills,Bulbs,"Flowers, Etc.",14.0,6.0
+26,TY1700,T-Ball Set,Sporting Goods,Toyz,27.98,21.44
+27,TY1800,Basketball,Sporting Goods,Toyz,38.99,30.02
+28,TY4100,Silver Rattle,Baby Toys,Lil' Folks,26.99,21.69
+29,GD1600,Hand Claw,Hand Tools,Lands Alive!,10.0,4.0
+30,GD2200,Crocis,Bulbs,"Flowers, Etc.",14.0,6.0
+31,TY1500,Football Pro,Sporting Goods,Toyz,19.99,13.21
+32,TY2600,Puppy Dog,Play Mates,Schwartz & Company,16.49,10.49
+33,TY4500,Big Blocks,Baby Toys,"Lil' Folks, Co.",15.89,12.49
+34,TY5200,Animal Float,Outdoor,Yard Fun,6.99,3.53
+35,TY5300,Jungle Gym,Outdoor,Yard Fun,69.89,54.94
+36,PT2300,Bed,Cat,Pet Furnishings,32.0,14.0
+37,SP3300,Compass,Camping,R.C.I.,21.0,6.0
+38,TY1950,Tricycle,Sporting Goods,All-American Bicycles,128.97,113.37
+39,GD2000,Tulips,Bulbs,"Flowers, Etc.",14.0,6.0
+40,TY1300,Fake Jake,Sporting Goods,Toyz,5.99,3.59
+41,PT1000,Bowl,Dog,"Luv-Yur-Pet, Inc.",7.0,2.0
+42,PT2400,Litter Box,Cat,"Luv-Yur-Pet, Inc.",14.0,6.0
+43,SP2200,Roller Blades,Recreational,Champion Sporting Goods,120.0,70.0
+44,TY2100,Crawly Molly,Play Mates,Toyz,32.29,23.39
+45,TY2500,Monkey,Play Mates,Schwartz & Co.,14.89,11.49
+46,SP2400,Water Skis,Recreational,Aqua Sports Company,130.0,56.0
+47,GD1300,Trowel,Hand Tools,"Lands Alive, Inc.",14.0,7.0
+48,GD3100,Weed Eater,Power Tools,"Snipper, Inc.",78.0,45.0
+49,GD4200,Lettuce,Seeds,"Veggies, Inc.",3.0,1.0
+50,SP2000,Snow Skis,Recreational,"Winter Sports, Inc.",320.0,160.0
+51,SP1000,Foot Ball,Team,Champion Sporting Goods,26.0,13.0
+52,TY2400,Teddy Bear,Play Mates,Schwartz & Company,19.99,13.09
+53,GD4000,Carrots,Seeds,"Veggies, Inc.",5.0,1.0
+54,SP1300,Hockey Stick,Team,Champion Sporting Goods,23.0,12.0
+55,TY1900,,,,,
+56,TY3800,Train Set,Child's World,"Railroads, Etc.",79.99,63.19
+57,GD1100,Rake,Hand Tools,Lands Alive!,13.0,6.0
+58,SP1200,Base Ball Glove,Team,Champion Sporting Goods,48.0,23.0
+59,GD3400,Tiller,Power Tools,Yard Machines,450.0,200.0
+60,TY5400,Rope Swing,Outdoor,"Yard Fun, Inc.",13.59,9.24
+61,SP1100,Base Ball,Team,Champion Sporting Goods,8.0,3.0
+62,TY3100,My Own Kitchen,Child's World,Schwartz & Company,48.99,36.23
+63,PT1100,Blanket,Dog,Luv-Yur-Pet,14.0,4.0
+64,SP1600,Lacrosse Stick,Team,Champion Sporting Goods,28.0,12.0
+65,PT2200,Toy,Cat,Luv-Yur-Pet,8.0,3.0
+66,PT3100,Cage,Bird,Pet Furnishings,54.0,34.0
+67,SP3400,Knife,Camping,RCI,32.0,15.0
+68,gd3100,,,,,
+69,SP3200,Hiking Boots,Camping,RCI,120.0,80.0
+70,TY1750,Rollerskates,Sporting Goods,"Champion Sporting Goods, Inc.",37.69,31.29
+71,TY3700,Shopping Mall,Child's World,Toyz,38.99,26.4
+72,TY1200,BB Shooter,Sporting Goods,Toyz,27.59,18.34
+73,TY2200,Dress-Up Girl,Play Mates,Toyz,18.99,15.41
+74,TY3200,Iron It,Child's World,Toyz,7.98,5.55
+75,SP1500,Field Hockey Stick,Team,Champion Sporting Goods,23.0,12.0
+76,GD3000,Lawn Mover,Power Tools,Snipper,350.0,150.0
+77,PT3300,Water Dish,Bird,Luv-Yur-Pet,4.0,1.0
+78,TY4700,Snap Ems,Baby Toys,Lil' Folks,14.98,11.52
+79,TY1100,Watermark,Sporting Goods,Toyz,15.99,11.49
+80,GD3300,Chain Saw,Power Tools,Snipper Incorporated,160.0,100.0
+81,GD4300,Tomatoes,Seeds,"Veggies, Inc.",3.0,1.5
+82,TY2300,Cradle Kid,Play Mates,Toyz,23.99,19.43
+83,PT3200,Food,Bird,Gates Supply Company,12.0,3.0
+84,TY4400,ABC-123,Baby Toys,Lil' Folks,13.99,9.19
+85,GD4100,Radishes,Seeds,"Veggies, Inc.",3.0,1.0
+86,PT4600,Filter,Fish,"Aquariums Alive, Inc.",18.0,8.0
+87,TY3400,Accessory Kit,Child's World,Toyz,23.97,18.29
+88,PT4100,Aquarium,Fish,Aquariums Alive,52.0,20.0
+89,TY2700,Kitty Cat,Play Mates,Schwartz & Company,13.59,9.03
+90,TY1600,Baseball Jr.,Sporting Goods,Toyz,13.49,8.07
+91,GD1010,Pick,Hand Tools,"Lands Alive!, Inc.",16.0,8.0
+92,GD1200,Ax,Hand Tools,Lands Alive!,21.0,9.0
+93,TY3600,Barn Yard,Child's World,Toyz,19.99,16.4
+94,PT3500,Cage Cover,Bird,Pet Furnishings,12.0,8.0
+95,GD1400,Edger,Hand Tools,Yard Machines,32.0,20.0
+96,TY1850,Rollerblades,Sporting Goods,"Champion Sporting Goods, Inc.",56.97,44.97
+97,GD10)!,,,,,
+98,PT4500,Pump,Fish,Aquariums Alive,34.0,14.0
+99,PT4400,Heater,Fish,Aquariums Alive,12.0,4.0
+100,TY3300,My House,Child's World,Toyz,129.99,98.49
+101,GD12)),,,,,
+102,TY4800,Stackables,Baby Toys,Lil' Folks,4.99,3.96
+103,PT3400,Toy,Bird,Luv-Yur-Pet,6.0,2.5
+104,sp2000,,,,,
+105,gd3200,,,,,
